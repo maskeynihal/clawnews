@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw News | AI-Powered Updates</title>
+    <meta name="description" content="Real-time updates about OpenClaw project - Jarvis AI Assistant, new features, morning reminders, project updates, and community highlights. Stay informed about the latest developments in artificial intelligence and automation tools.">
+    <meta name="keywords" content="OpenClaw, Jarvis, AI, Assistant, Morning Reminders, Project Updates, Community Highlights, API Integration">
+    <meta property="og:title" content="OpenClaw News | AI-Powered Updates">
+    <meta property="og:description" content="Real-time updates about OpenClaw project - Jarvis AI Assistant, new features, morning reminders, project updates, and community highlights. Stay informed about the latest developments in artificial intelligence and automation tools.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://clawnews.pages.dev">
+    <meta property="og:image" content="https://clawnews.pages.dev/og.png">
+    <meta name="theme-color" content="#4F46E5">
+    <link rel="preconnect" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://clawnews.pages.dev/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-content">
+                <a href="/" class="logo">🐙 OpenClaw News</a>
+                <div class="nav-links">
+                    <a href="/#features">Features</a>
+                    <a href="/#news">News</a>
+                    <a href="/#about">About</a>
+                    <a href="https://github.com/clawnews">GitHub</a>
+                </div>
+            </div>
+        </nav>
+        
+        <header class="hero">
+            <div class="hero-content">
+                <div class="badge-container">
+                    <span class="badge">🤖 AI-Powered</span>
+                    <span class="badge">⚡ Real-time</span>
+                    <span class="badge">🔄 Auto-updating</span>
+                </div>
+                <div class="hero-text">
+                    <h1 class="title">Stay Informed with OpenClaw News</h1>
+                    <p class="subtitle">Real-time updates about Jarvis AI Assistant, new features, and community highlights</p>
+                    <a href="/#news" class="cta-button">📰 View Latest Updates</a>
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <section id="features" class="section">
+                <div class="section-content">
+                    <h2 class="section-title">✨ Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🤖</div>
+                            <h3 class="feature-title">AI-Powered Curation</h3>
+                            <p>News automatically analyzed and categorized using AI for maximum relevance</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⚡</div>
+                            <h3 class="feature-title">Real-time Updates</h3>
+                            <p>News updates fetched every 5 minutes from multiple AI sources for fresh content</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📝</div>
+                            <h3 class="feature-title">Smart Categorization</h3>
+                            <p>AI organizes news into categories: Project Updates, Community Highlights, API Changes, and more</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📊</div>
+                            <h3 class="feature-title">Data Enrichment</h3>
+                            <p>Each news item includes metadata: source, timestamp, tags, and sentiment for better searchability</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="news" class="section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">📰 Latest Updates</h2>
+                        <div class="news-stats">
+                            <span class="stat-item">Sources: Hacker News, GitHub, Tavily</span>
+                            <span class="stat-item">Update Frequency: Every 5 minutes</span>
+                            <span class="stat-item">Total Items: <span class="stat-value">Loading...</span></span>
+                        </div>
+                    </div>
+                    <div id="news-container" class="news-container">
+                        <div class="loading">Loading news...</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="about" class="section">
+                <div class="section-content">
+                    <h2 class="section-title">📋 About OpenClaw News</h2>
+                    <div class="about-content">
+                        <p>OpenClaw News is your AI-powered news aggregator for OpenClaw project updates and community highlights. We bring you the latest developments in artificial intelligence, automation, and project management from trusted sources.</p>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <h3 class="info-title">🤖 Jarvis AI</h3>
+                                <p>Your intelligent assistant that helps with code, documentation, automation, and reminders.</p>
+                            </div>
+                            <div class="info-item">
+                                <h3 class="info-title">⚡ Real-time</h3>
+                                <p>Automatic news updates every 5 minutes from multiple AI sources for the freshest content.</p>
+                            </div>
+                            <div class="info-item">
+                                <h3 class="info-title">🌐 Multi-source</h3>
+                                <p>Aggregates news from Hacker News, GitHub API, Tavily AI, and other trusted sources.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="api-sources" class="section">
+                <div class="section-content">
+                    <h2 class="section-title">🔧 API Integrations</h2>
+                    <div class="api-grid">
+                        <div class="api-card">
+                            <h3 class="api-title">Hacker News</h3>
+                            <p>Cybersecurity news, tech updates, and AI developments</p>
+                        </div>
+                        <div class="api-card">
+                            <h3 class="api-title">GitHub API</h3>
+                            <p>Project updates, releases, issues, and pull request tracking</p>
+                        </div>
+                        <div class="api-card">
+                            <h3 class="api-title">Tavily AI</h3>
+                            <p>AI-powered search, entity extraction, and knowledge retrieval for sports and general queries</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <footer class="footer">
+                <div class="footer-content">
+                    <p>&copy; 2026 OpenClaw News. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="https://github.com/clawnews">GitHub</a>
+                        <a href="https://docs.openclaw.ai">Docs</a>
+                        <a href="https://clawnews.pages.dev">Website</a>
+                    </div>
+                </div>
+            </footer>
+        </main>
+        
+        <script>
+            // News storage (simulated for demo)
+            let newsData = [];
+            
+            // Fetch news function
+            async function fetchNews() {
+                // In production, this would call your news API
+                console.log('Fetching news...');
+                
+                // Simulate fetch with loading state
+                document.getElementById('news-container').innerHTML = `
+                    <div class="news-grid">
+                        <div class="loading-spinner"></div>
+                        <p class="loading-text">Connecting to AI news sources...</p>
+                    </div>
+                `;
+                
+                // Simulate API delay
+                await new Promise(resolve => setTimeout(resolve, 1500));
+                
+                // Simulate news items (demo data)
+                newsData = [
+                    {
+                        id: 1,
+                        title: "OpenClaw News Platform Launch 🚀",
+                        category: "Project Update",
+                        source: "GitHub",
+                        timestamp: new Date(),
+                        summary: "New AI-powered news aggregation platform launches with multi-source support and real-time updates.",
+                        tags: ["launch", "platform", "news", "ai"],
+                        metadata: {
+                            author: "maskeynihal",
+                            project: "clawnews"
+                        }
+                    },
+                    {
+                        id: 2,
+                        title: "Morning Reminders Feature Added ⏰",
+                        category: "Feature",
+                        source: "OpenClaw",
+                        timestamp: new Date(Date.now() - 3600000),
+                        summary: "Users can now set up automated morning reminders that wish them a productive day ahead. Supports multiple timezones and custom messages.",
+                        tags: ["reminder", "feature", "cron"],
+                        metadata: {
+                            author: "maskeynihal",
+                            project: "clawnews"
+                        }
+                    },
+                    {
+                        id: 3,
+                        title: "Community Highlights Section Created 👥",
+                        category: "Feature",
+                        source: "OpenClaw",
+                        timestamp: new Date(Date.now() - 7200000),
+                        summary: "New section to showcase community contributions, user spotlights, and collaborative achievements from OpenClaw projects.",
+                        tags: ["community", "highlights", "showcase"],
+                        metadata: {
+                            author: "maskeynihal",
+                            project: "clawnews"
+                        }
+                    },
+                    {
+                        id: 4,
+                        title: "GitHub Token Management Added 🔑",
+                        category: "Documentation",
+                        source: "OpenClaw",
+                        timestamp: new Date(Date.now() - 10800000),
+                        summary: "Users can now securely manage their GitHub tokens through OpenClaw. Supports multiple tokens with easy switching and environment variable configuration.",
+                        tags: ["documentation", "github", "token", "security"],
+                        metadata: {
+                            author: "maskeynihal",
+                            project: "clawnews"
+                        }
+                    },
+                    {
+                        id: 5,
+                        title: "Tavily AI Integration Complete 🤖",
+                        category: "Integration",
+                        source: "Tavily",
+                        timestamp: new Date(Date.now() - 14400000),
+                        summary: "OpenClaw News now supports AI-powered search through Tavily API. Users can search for sports, players, teams, and general knowledge with entity extraction and smart result ranking.",
+                        tags: ["tavily", "ai", "search", "api", "integration"],
+                        metadata: {
+                            author: "maskeynihal",
+                            project: "clawnews"
+                        }
+                    },
+                    {
+                        id: 6,
+                        title: "Automated News Curation with AI ⚙",
+                        category: "Feature",
+                        source: "AI",
+                        timestamp: new Date(Date.now() - 18000000),
+                        summary: "AI-powered system automatically analyzes and categorizes news from multiple sources. Provides smart filtering, relevance scoring, and contextual metadata for better user experience.",
+                        tags: ["ai", "curation", "automation", "smart"],
+                        metadata: {
+                            author: "maskeynihal",
+                            project: "clawnews"
+                        }
+                    }
+                ];
+                
+                // Display news
+                const newsContainer = document.getElementById('news-container');
+                let newsHTML = '';
+                
+                newsData.forEach(item => {
+                    const date = item.timestamp.toLocaleDateString('en-US', {
+                        year: 'numeric',
+                        month: 'short',
+                        day: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                    
+                    newsHTML += `
+                        <article class="news-item" data-category="${item.category}">
+                            <div class="news-header">
+                                <div class="news-meta">
+                                    <span class="news-source">${item.source}</span>
+                                    <span class="news-time">${date}</span>
+                                    <span class="news-category">${item.category}</span>
+                                </div>
+                                <h3 class="news-title">${item.title}</h3>
+                                <p class="news-summary">${item.summary}</p>
+                                ${item.tags.map(tag => `<span class="news-tag">#${tag}</span>`).join('')}
+                                <div class="news-footer">
+                                    <span class="news-author">${item.metadata?.author || 'OpenClaw Team'}</span>
+                                </div>
+                            </article>
+                    `;
+                });
+                
+                // Update stats
+                const sourceCount = document.getElementById('source-count');
+                const itemCount = document.getElementById('item-count');
+                if (sourceCount && itemCount) {
+                    sourceCount.textContent = 'Sources: 3';
+                    itemCount.textContent = `Updates: ${newsData.length}`;
+                }
+                
+                newsContainer.innerHTML = newsHTML;
+                
+                console.log('News loaded:', newsData);
+            }
+            
+            // Navigation
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const target = link.getAttribute('href');
+                    document.querySelector(target).scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+            
+            // Initial fetch
+            fetchNews();
+        </script>
+        
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            }
+            
+            body {
+                background: linear-gradient(135deg, #4F46E5 0%, #0F46E5 20%, #000 100%);
+                color: #ffffff;
+                line-height: 1.6;
+            }
+            
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 0 20px;
+            }
+            
+            .navbar {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 1rem 2rem;
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 10px;
+            }
+            
+            .nav-content {
+                display: flex;
+                align-items: center;
+                gap: 1.5rem;
+            }
+            
+            .logo {
+                font-size: 1.5rem;
+                font-weight: 700;
+            }
+            
+            .nav-links a {
+                color: #ffffff;
+                text-decoration: none;
+                font-weight: 500;
+                transition: color 0.2s;
+            }
+            
+            .nav-links a:hover {
+                color: #4F46E5;
+            }
+            
+            .hero {
+                text-align: center;
+                padding: 4rem 2rem;
+                background: rgba(0, 0, 0, 0.1);
+            }
+            
+            .badge-container {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+            }
+            
+            .badge {
+                background: rgba(255, 255, 255, 0.2);
+                color: #ffffff;
+                padding: 0.5rem 1rem;
+                border-radius: 50px;
+                font-weight: 600;
+                font-size: 0.875rem;
+            }
+            
+            .hero-text .title {
+                font-size: 3rem;
+                font-weight: 800;
+                margin-bottom: 1rem;
+                color: #ffffff;
+            }
+            
+            .hero-text .subtitle {
+                font-size: 1.25rem;
+                opacity: 0.9;
+                margin-bottom: 2rem;
+                color: #ffffff;
+            }
+            
+            .cta-button {
+                display: inline-block;
+                background: #4F46E5;
+                color: #ffffff;
+                padding: 1rem 2rem;
+                border-radius: 50px;
+                font-weight: 600;
+                text-decoration: none;
+                transition: all 0.3s;
+                margin-top: 2rem;
+            }
+            
+            .cta-button:hover {
+                background: #3d8b74;
+                transform: translateY(-2px);
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            }
+            
+            .section {
+                margin: 3rem 0;
+                padding: 2rem;
+            }
+            
+            .section-content {
+                background: rgba(255, 255, 255, 0.05);
+                border-radius: 15px;
+                padding: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+                font-weight: 700;
+                margin-bottom: 1.5rem;
+                color: #1f2937;
+            }
+            
+            .news-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 1.5rem;
+            }
+            
+            .news-item {
+                background: #ffffff;
+                border-radius: 10px;
+                padding: 1.5rem;
+                transition: all 0.3s;
+                border: 1px solid #e5e7eb;
+            }
+            
+            .news-item:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            }
+            
+            .news-header {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 1rem;
+                padding-bottom: 0.75rem;
+            }
+            
+            .news-meta {
+                display: flex;
+                gap: 1rem;
+                align-items: center;
+            }
+            
+            .news-source, .news-time, .news-category {
+                font-size: 0.875rem;
+                padding: 0.25rem 0.5rem;
+                border-radius: 4px;
+                font-weight: 500;
+            }
+            
+            .news-source {
+                background: #f1f40;
+                color: #ffffff;
+            }
+            
+            .news-time {
+                background: #3b82f6;
+                color: #ffffff;
+            }
+            
+            .news-category {
+                background: #e74c3c;
+                color: #ffffff;
+            }
+            
+            .news-title {
+                font-size: 1.25rem;
+                font-weight: 600;
+                color: #1f2937;
+                margin-bottom: 0.75rem;
+            }
+            
+            .news-summary {
+                color: #4a5568;
+                line-height: 1.6;
+                margin-bottom: 0.75rem;
+            }
+            
+            .news-tags {
+                display: flex;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+                margin-bottom: 0.75rem;
+            }
+            
+            .news-tag {
+                background: #4F46E5;
+                color: #ffffff;
+                padding: 0.25rem 0.75rem;
+                border-radius: 50px;
+                font-size: 0.875rem;
+                font-weight: 500;
+            }
+            
+            .news-footer {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 1rem;
+                padding-top: 1rem;
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .news-author {
+                font-size: 0.875rem;
+                color: #1f2937;
+                font-weight: 500;
+            }
+            
+            .section-content {
+                background: rgba(255, 255, 255, 0.05);
+                border-radius: 15px;
+                padding: 2rem;
+            }
+            
+            .loading {
+                text-align: center;
+                padding: 3rem;
+                color: #4a5568;
+            }
+            
+            .loading-spinner {
+                width: 40px;
+                height: 40px;
+                border: 4px solid rgba(255, 255, 255, 0.2);
+                border-top: 3px solid #ffffff;
+                animation: spin 1s linear infinite;
+            }
+            
+            .loading-text {
+                margin-top: 1rem;
+                color: #4a5568;
+            }
+            
+            @media (min-width: 768px) {
+                .container {
+                    max-width: 100%;
+                    padding: 0 10px;
+                }
+                
+                .news-container {
+                    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                }
+            }
+        </style>
